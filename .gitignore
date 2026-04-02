@@ -1,0 +1,23 @@
+# Prerequisites
+*.log
+*.pyc
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build directories and dependencies
+node_modules/
+dist/
+build/
+bin/
+obj/
+
+# Environment variables (Crucial for security!)
+.env
+.env.local
+
+# IDE specific files
+.vscode/
+.idea/
